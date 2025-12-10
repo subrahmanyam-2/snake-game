@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Snake Game - Mobile Friendly</title>
+    <link rel="stylesheet" href="styles.css">
+    
+   
+</head>
+<body>
+    <h1>Snake Game</h1>
+    <canvas id="game-board"></canvas>
+    <p id="score">Score: 0</p>
+    <button id="start-game">Start Game</button>
+
+    <div class="controls">
+        <button id="btn-up" class="up">⬆️</button>
+        <button id="btn-left" class="left">⬅️</button>
+        <button id="btn-down" class="down">⬇️</button>
+        <button id="btn-right" class="right">➡️</button>
+    </div>
+
+    <div id="game-overlay"></div>
+    <div id="game-over-message">Game Over! Press Start to Play Again.</div>
+    <script src="js/game.js"></script>
+    <script src="js/sounds.js"></script>
+
+    
+</body>
+</html>
